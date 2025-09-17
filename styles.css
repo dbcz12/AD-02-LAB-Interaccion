@@ -1,0 +1,15 @@
+/* *Comentarios en CSS*/
+/* Todos los H1 son verdes */
+h1 {
+    color: green;
+}
+
+/* Clase blue = color azul */
+.blue {
+    color: blue;
+}
+
+/* ID red = color rojo */
+#red {
+    color: red;
+}
